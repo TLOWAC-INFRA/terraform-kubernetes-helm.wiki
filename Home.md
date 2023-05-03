@@ -25,3 +25,11 @@ helm install myApp
 // helm chart 를 수정한 뒤 수정한 내용을 반영하기 위한 명령어
 helm upgrade myApp 
 ```
+
+### [terraform-docs](https://github.com/terraform-docs/terraform-docs/)
+> 참고 링크 : https://dev.to/pwd9000/auto-generate-documentation-from-terraform-modules-42bl
+
+terraform 을 사용하여 인프라를 구성하는 경우 사용된 도구들의 버전, Provider, Module, Resources, Input 등의 정보를 README.md 또는 
+별도의 wiki 에 작성하여 관리해야 한다. terraform-docs 는 이러한 점에 있어서 개발자가 일일이 README.md 파일을 업데이트하는 불편함을 해결해준다. 
+
+terraform-docs cli, git-commit-hook 등을 사용할 수 있으며, 현재 출시된 [github-action](https://github.com/terraform-docs/gh-actions) 도 존재하기 때문에 CI/CD 에 포함할 수 도 있다. 
