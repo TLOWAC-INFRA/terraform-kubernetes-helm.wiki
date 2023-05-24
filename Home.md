@@ -6,7 +6,9 @@ Welcome to the terraform-kubernetes wiki!
 - helm 설명 영상 : https://www.youtube.com/watch?v=m7iZtjeIHJw
 - helm chart repo 구성 및 CI/CD 구성 참고 : https://happycloud-lee.tistory.com/5
 
-
+## k8s 플러그인
+### [kubetail](https://github.com/johanhaleby/kubetail)
+현재 동작하고 있는 POD 의 모든 로그를 출력한다.
 
 ## infra 구성시 유용한 도구 리스트
 ### [tfenv](https://github.com/tfutils/tfenv)
